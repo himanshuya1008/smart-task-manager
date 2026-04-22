@@ -11,6 +11,7 @@ app.use(cors({
     'http://localhost:3000',
     'http://localhost:3001',
     'https://smart-task-manager.vercel.app',
+    'https://smart-task-manager-rosy-eight.vercel.app',
     process.env.FRONTEND_URL
   ],
   credentials: true
